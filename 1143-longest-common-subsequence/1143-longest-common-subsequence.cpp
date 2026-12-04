@@ -55,6 +55,26 @@ public:
         return dp[0][0];  
     }
 
+    int solveByTabulationNoLoopChange(string a, string b){     
+        
+        vector<int>curr(b.size()+1, 0);
+        vector<int>next(b.size()+1, 0);
+        for(int i=a.size()-1;i>=0;i--){
+            for(int j=b.size()-1;j>=0;j--){
+                int ans = 0;
+                if(a[i] == b[j]){   
+                    ans = 1 + next[j+1];
+                }
+                else{    
+                    ans = 0 + max(curr[j+1] , next[j]);
+                }
+                curr[j] = ans;                                      
+            }
+            next = curr; //vr jatoy travel karat so
+        }
+        return next[0];  
+    }
+
     int solveByTabulationSO(string a, string b){     //TC:O(n*m), SC:O(2m)
         vector<int> curr(b.size()+1, 0);
         vector<int> next(b.size()+1, 0);
@@ -80,6 +100,6 @@ public:
         int j = 0;
         vector<vector<int>>dp(text1.size(), vector<int>(text2.size(), -1));
         return solveByMem(text1, text2, i, j, dp);*/
-        return solveByTabulationSO(text1, text2);
+        return solveByTabulationNoLoopChange(text1, text2);
     }
 };
