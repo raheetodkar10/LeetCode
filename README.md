@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/raheetodkar10/LeetCode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/raheetodkar10/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raheetodkar10/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0041-first-missing-positive](https://github.com/raheetodkar10/LeetCode/tree/master/0041-first-missing-positive) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/raheetodkar10/LeetCode/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/raheetodkar10/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raheetodkar10/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0086-partition-list](https://github.com/raheetodkar10/LeetCode/tree/master/0086-partition-list) |
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/raheetodkar10/LeetCode/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/raheetodkar10/LeetCode/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/raheetodkar10/LeetCode/tree/master/0134-gas-station) |
 | [0605-can-place-flowers](https://github.com/raheetodkar10/LeetCode/tree/master/0605-can-place-flowers) |
